@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brasilis - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <h1>🎯 Brasilis System</h1>
+            <button id="logout-btn" class="btn btn-secondary">Sair</button>
+        </header>
+
+        <main class="dashboard-main">
+            <div class="welcome-card">
+                <h2>Bem-vindo(a), <span id="username">Usuário</span>! 👋</h2>
+                <p>Você está autenticado com sucesso.</p>
+            </div>
+
+            <div class="user-info-card">
+                <h3>📋 Informações da Conta</h3>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="info-label">Nome de Usuário:</span>
+                        <span class="info-value" id="user-username">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Email:</span>
+                        <span class="info-value" id="user-email">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Membro desde:</span>
+                        <span class="info-value" id="user-created">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Último acesso:</span>
+                        <span class="info-value" id="user-lastlogin">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="actions-card">
+                <h3>⚙️ Ações Rápidas</h3>
+                <div class="actions-grid">
+                    <button class="action-btn" onclick="alert('Funcionalidade em desenvolvimento')">
+                        <span class="action-icon">👤</span>
+                        <span class="action-text">Editar Perfil</span>
+                    </button>
+                    <button class="action-btn" onclick="alert('Funcionalidade em desenvolvimento')">
+                        <span class="action-icon">🔒</span>
+                        <span class="action-text">Alterar Senha</span>
+                    </button>
+                    <button class="action-btn" onclick="alert('Funcionalidade em desenvolvimento')">
+                        <span class="action-icon">⚙️</span>
+                        <span class="action-text">Configurações</span>
+                    </button>
+                    <button class="action-btn" onclick="alert('Funcionalidade em desenvolvimento')">
+                        <span class="action-icon">❓</span>
+                        <span class="action-text">Ajuda</span>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="dashboard-footer">
+            <p>© 2025 Brasilis System - Sistema de Autenticação</p>
+        </footer>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
